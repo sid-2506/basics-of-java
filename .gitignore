@@ -36,3 +36,22 @@ build/
 
 ### Mac OS ###
 .DS_Store
+
+# Java
+*.class
+*.log
+*.jar
+*.war
+*.ear
+
+# IntelliJ
+#*.iml
+.idea/
+
+# Build directories
+/target/
+/build/
+
+# OS-specific
+#.DS_Store
+Thumbs.db
